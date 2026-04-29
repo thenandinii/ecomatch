@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-nature-heading bg-nature-bg;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-nature-accent hover:opacity-90 text-nature-heading font-bold py-3 px-6 rounded-full transition-all duration-200 shadow-sm border border-nature-sage/30;
+  }
+
+  .btn-secondary {
+    @apply border border-nature-primary/30 hover:bg-nature-sage/10 text-nature-primary font-medium py-3 px-6 rounded-full transition-all duration-200;
+  }
+
+  .card {
+     @apply bg-white/80 backdrop-blur-md rounded-2xl shadow-sm border border-nature-sage/20 p-8;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white/50 border border-nature-sage/30 rounded-xl text-nature-heading placeholder-nature-sage focus:outline-none focus:ring-2 focus:ring-nature-primary/20 focus:border-nature-primary transition-all duration-200;
+  }
+}
